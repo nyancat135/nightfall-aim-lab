@@ -1,0 +1,12 @@
+node_modules
+dist
+.nightfall-src
+.ref
+*.log
+.playwright
+screenshots
+test-results
+.DS_Store
+dev.pid
+tsconfig.tsbuildinfo
+.site-id
